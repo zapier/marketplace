@@ -57,6 +57,36 @@
       }
     },
     {
+      "name": "home-services",
+      "displayName": "Zapier for Home Services",
+      "description": "Run the office side of a home service business with Jobber, Housecall Pro and ServiceTitan: answer new leads, chase open estimates, text appointment reminders and get more Google reviews. Works through Zapier with JobNimbus, ServiceM8, Workiz, CompanyCam and QuickBooks Online, plus leads from Yelp, Angi, Thumbtack, CallRail and Facebook Lead Ads. Built for plumbing, HVAC, roofing, electrical, cleaning and landscaping companies. Do it once from a chat or keep it running as an automation.",
+      "category": "productivity",
+      "tags": [
+        "home-services",
+        "field-service",
+        "contractors",
+        "jobber",
+        "housecall-pro",
+        "servicetitan",
+        "jobnimbus",
+        "servicem8"
+      ],
+      "author": {
+        "name": "Zapier",
+        "email": "support@zapier.com",
+        "url": "https://zapier.com"
+      },
+      "homepage": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier-home-services",
+      "repository": "https://github.com/zapier/zapier-mcp",
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/zapier/zapier-mcp.git",
+        "path": "plugins/zapier-home-services",
+        "ref": "main"
+      }
+    },
+    {
       "name": "mcp",
       "displayName": "Zapier MCP",
       "description": "Hosted Zapier MCP server — connect any agent to 10,000+ apps.",
@@ -78,6 +108,36 @@
         "source": "git-subdir",
         "url": "https://github.com/zapier/zapier-mcp.git",
         "path": "plugins/zapier",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "sales",
+      "displayName": "Zapier for Sales",
+      "description": "Work leads and deals in Follow Up Boss, Pipedrive, Salesforce, HubSpot, Close, Zoho CRM and LeadConnector: text new leads within minutes, log Plaud, Fathom and Fireflies call notes to the CRM, create deals when a Calendly meeting is booked, and track PandaDoc and Docusign proposals. Works through Zapier with Quo, Twilio, RingCentral and Aircall for calls and texts. Do it once from a chat or as an automation for every new lead or booked meeting.",
+      "category": "productivity",
+      "tags": [
+        "sales",
+        "crm",
+        "leads",
+        "speed-to-lead",
+        "follow-up-boss",
+        "pipedrive",
+        "close",
+        "zoho-crm"
+      ],
+      "author": {
+        "name": "Zapier",
+        "email": "support@zapier.com",
+        "url": "https://zapier.com"
+      },
+      "homepage": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier-sales",
+      "repository": "https://github.com/zapier/zapier-mcp",
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/zapier/zapier-mcp.git",
+        "path": "plugins/zapier-sales",
         "ref": "main"
       }
     },

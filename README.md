@@ -6,7 +6,9 @@ Zapier's plugin marketplace for coding agents. One command to add, then install 
 | --- | --- | --- |
 | `agent-skills` | Skills | Zapier-authored agentskills.io skills for compatible clients |
 | `gtm-cheat-codes` | Skills | Marketing / sales / CS workflow recipes |
+| `home-services` | Skills + MCP server | Zapier MCP with job skills for home service businesses: Jobber, Housecall Pro, ServiceTitan |
 | `mcp` | MCP server | Hosted Zapier MCP — connect any agent to 10,000+ apps |
+| `sales` | Skills + MCP server | Zapier MCP with job skills for sales teams: Follow Up Boss, Pipedrive, Salesforce, HubSpot |
 | `sdk` | SDK | TypeScript helpers for building against Zapier |
 | `wade-skills` | Skills | Wade Foster's (Zapier CEO) day-to-day agent skills |
 
