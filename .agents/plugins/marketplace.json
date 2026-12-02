@@ -7,7 +7,7 @@
     {
       "name": "zapier",
       "displayName": "Zapier MCP",
-      "description": "Hosted Zapier MCP server — connect any agent to 9,000+ apps.",
+      "description": "Hosted Zapier MCP server — connect any agent to 10,000+ apps.",
       "category": "Productivity",
       "source": {
         "source": "git-subdir",

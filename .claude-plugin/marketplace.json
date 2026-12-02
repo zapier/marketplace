@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "zapier",
-  "description": "Official Zapier plugins for Claude Code — connect agents to 9,000+ apps as MCP servers, agentskills.io skills, or SDK helpers.",
+  "description": "Official Zapier plugins for Claude Code — connect agents to 10,000+ apps as MCP servers, agentskills.io skills, or SDK helpers.",
   "owner": {
     "name": "Zapier",
     "email": "support@zapier.com",
@@ -59,7 +59,7 @@
     {
       "name": "mcp",
       "displayName": "Zapier MCP",
-      "description": "Hosted Zapier MCP server — connect any agent to 9,000+ apps.",
+      "description": "Hosted Zapier MCP server — connect any agent to 10,000+ apps.",
       "category": "productivity",
       "tags": [
         "mcp",
