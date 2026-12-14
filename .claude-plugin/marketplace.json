@@ -32,6 +32,36 @@
       }
     },
     {
+      "name": "customer-support",
+      "displayName": "Zapier for Customer Support",
+      "description": "Work the support queue in Zendesk, Freshdesk, Help Scout, Intercom and Front: find tickets and read their history, draft replies for agent approval, look up the customer's Recharge subscription, ShipStation shipment or Vitally account, escalate bugs to GitHub, GitLab or Shortcut, flag urgent tickets and send a daily ticket digest. Works through Zapier, once from a chat or as an automation for every new ticket.",
+      "category": "productivity",
+      "tags": [
+        "customer-support",
+        "help-desk",
+        "support-tickets",
+        "customer-service",
+        "ticketing",
+        "live-chat",
+        "zendesk",
+        "freshdesk"
+      ],
+      "author": {
+        "name": "Zapier",
+        "email": "support@zapier.com",
+        "url": "https://zapier.com"
+      },
+      "homepage": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier-customer-support",
+      "repository": "https://github.com/zapier/zapier-mcp",
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/zapier/zapier-mcp.git",
+        "path": "plugins/zapier-customer-support",
+        "ref": "main"
+      }
+    },
+    {
       "name": "gtm-cheat-codes",
       "displayName": "GTM Cheat Codes",
       "description": "Go-to-market skills for marketing, sales, and customer-success workflows — a curated set of Zapier-authored recipes agents can dispatch on demand.",
@@ -108,6 +138,36 @@
         "source": "git-subdir",
         "url": "https://github.com/zapier/zapier-mcp.git",
         "path": "plugins/zapier",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "real-estate",
+      "displayName": "Zapier for Real Estate",
+      "description": "Work real estate leads and deals in Follow Up Boss, kvCORE and Lofty: find and update contacts, add notes and tasks, text new leads within minutes, rank who to call first, post new listings and open a Dotloop loop when a deal goes under contract. Works through Zapier with Brivity, Sierra Interactive, Wise Agent, BoomTown, Real Geeks, Homebot and Fello. For agents, teams and brokerages, once from a chat or as an automation.",
+      "category": "productivity",
+      "tags": [
+        "real-estate",
+        "realtor",
+        "real-estate-agent",
+        "brokerage",
+        "follow-up-boss",
+        "kvcore",
+        "lofty",
+        "brivity"
+      ],
+      "author": {
+        "name": "Zapier",
+        "email": "support@zapier.com",
+        "url": "https://zapier.com"
+      },
+      "homepage": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier-real-estate",
+      "repository": "https://github.com/zapier/zapier-mcp",
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/zapier/zapier-mcp.git",
+        "path": "plugins/zapier-real-estate",
         "ref": "main"
       }
     },
